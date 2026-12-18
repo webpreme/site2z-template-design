@@ -490,7 +490,6 @@ html.is-lock{overflow:hidden}
           <div class="tit-line"><h2 class="heading-1">Facilities</h2><span class="bar"></span><span class="kr">부대시설</span></div>
           <p class="sub">머무는 동안 누리는 공간을 소개합니다.</p>
         </div>
-        <a href="site2z-temp1-guide.html#guide-amenities" class="circle-link">자세히 보기<i><svg class="ico" viewBox="0 0 20 20"><path d="M3.5 10h13M11.5 5l5 5-5 5"/></svg></i></a>
       </div>
       <div class="space-ctrl" id="spaceCtrl">
         <span class="bar"><i id="spaceBar"></i></span>
@@ -896,7 +895,7 @@ const spaceWrap = document.getElementById('spaceWrap');
 const spaceTrack = document.getElementById('spaceTrack');
 const CARD_W = 456, GAP = 16, VIEW = 1440; // 카드 폭 · 간격 · 콘텐츠 폭
 let spaceCount = 5, spaceIdx = 0, spaceMaxIdx = 0, spaceSlide = false;
-const card = ([name, desc, img]) => `<a href="site2z-temp1-guide.html#guide-amenities" class="space-card" draggable="false"><img src="${img}" alt="${name}"><div class="txt"><strong>${name}</strong><p>${desc}</p></div></a>`;
+const card = ([name, desc, img]) => `<div class="space-card"><img src="${img}" alt="${name}"><div class="txt"><strong>${name}</strong><p>${desc}</p></div></div>`;
 // 마지막 카드 오른쪽 끝이 콘텐츠 폭(1440) 끝에 딱 맞는 위치까지만 이동
 const maxOffset = () => Math.max(0, spaceCount * CARD_W + (spaceCount - 1) * GAP - VIEW);
 function renderSpace(count) {
